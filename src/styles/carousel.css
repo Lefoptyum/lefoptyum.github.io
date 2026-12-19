@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap");
+
+.carousel {
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 20px;
+  z-index: 1;
+}
+
+.cardstack-container {
+  perspective: 800px;
+  position: relative;
+  height: 320px;
+  width: 320px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cardstack-container:active {
+  cursor: grabbing;
+}
+
+.cardstack-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  user-select: none;
+  -webkit-user-select: none;
+  transform-style: preserve-3d;
+  height: 320px;
+  width: 320px;
+  will-change: transform, opacity;
+}
+
+.cardstack-card-content {
+  pointer-events: none;
+  flex-direction: column;
+  border-radius: 24px;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: filter 0.3s ease;
+  filter: brightness(1);
+  position: relative;
+}
+
+.carousel-controls {
+  gap: 24px;
+}
+
+.car-arrow-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: transparent;
+  border: 3px solid #fff;
+  color: #fff;
+
+  cursor: pointer;
+  transition:
+    background 0.25s,
+    transform 0.15s;
+  outline: none;
+  padding: 0;
+}
+
+.car-arrow-btn:hover {
+  background: #9e9384;
+  transform: scale(1.05);
+}
+
+.car-arrow-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.car-arrow-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.car-dots-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px;
+}
+
+.car-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.3s;
+  outline: none;
+}
+
+.car-dot.car-dot-active {
+  background: #ffffff;
+}
+
+@media (max-width: 1500px) {
+  .cardstack-container {
+    height: 280px;
+    width: 280px;
+  }
+
+  .cardstack-card {
+    height: 280px;
+    width: 280px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .cardstack-container {
+    height: 240px;
+    width: 240px;
+  }
+
+  .cardstack-card {
+    height: 240px;
+    width: 240px;
+  }
+}

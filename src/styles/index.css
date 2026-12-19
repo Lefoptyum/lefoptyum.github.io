@@ -5,25 +5,34 @@
   --nord1: #3b4252;
   --nord2: #434c5e;
   --nord3: #4c566a;
-  --nord0opac: #576278;
+  --nord0opac: #242936;
+
+  --nordAcc: #88c0d0;
 
   /* Semantic UI Aliases */
-  --bg-base: var(--nordbg);
-  --bg-surface: var(--nord0);
-  --bg-elevated: var(--nord1);
-  --border-subtle: var(--nord2);
+  --bg-base: var(--nord0);
+  --bg-surface: var(--nord1);
+  --bg-elevated: var(--nord2);
+  --border-subtle: var(--nord3);
+  --accent: var(--nordAcc);
   --text-muted: var(--nord3);
 
   --transition: 0.5s ease-in-out;
-  --text: #A0AABE;
+  --text: #fff;
+  --text-muted: var(--nord3);
 }
 
 * {
   color: var(--text);
+  font-family: "Rubik", sans-serif;
 }
 
 .content-section {
   height: 100dvh;
   width: 100dvw;
   overflow-x: hidden;
+}
+
+h1 {
+  font-size: 2.2em;
 }

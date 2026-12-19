@@ -1,0 +1,16 @@
+.btn-alt {
+  padding: 8px;
+  border-radius: 5px;
+  margin: 0 5px;
+  font-size: 1.1rem;
+  font-weight: 350;
+  background: transparent;
+  border: 3px solid var(--text-muted);
+  cursor: pointer;
+}
+
+.btn-alt.active {
+  background: var(--accent);
+  color: var(--bg-base);
+  border: none;
+}
