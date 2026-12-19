@@ -1,17 +1,13 @@
 :root {
-  --bg: #000000;
+  --background: #000000;
+  --transition:0.5s ease-in-out;
+  --white: #ffffff;
+  
+  --text: var(--white);
 }
 
-* {
-  margin: 0;
-  border: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html,
-body {
-  background-color: var(--bg);
+*{
+ color:var(--text)
 }
 
 .content-section {

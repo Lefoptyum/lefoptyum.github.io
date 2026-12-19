@@ -13,7 +13,7 @@ export const Loader = () => {
     load: 100,
     draw: 500,
     fill: 1100,
-    transform: 1600,
+    trans: 1600,
     fade: 2000,
     finish: 3000,
   };
@@ -24,14 +24,8 @@ export const Loader = () => {
     const loadTimeout = setTimeout(() => setLoaded(true), tim.load);
     const drawTimeout = setTimeout(() => setDraw(true), tim.draw);
     const fillTimeout = setTimeout(() => setFill(true), tim.fill);
-    const transformTimeout = setTimeout(
-      () => setTransform(true),
-      tim.transform,
-    );
-    const fadeTimeout = setTimeout(() => {
-      setFade(true);
-      document.body.style.overflow = "";
-    }, tim.fade);
+    const transTimeout = setTimeout(() => setTransform(true), tim.trans);
+    const fadeTimeout = setTimeout(() => setFade(true), tim.fade); //      document.body.style.overflow = "";
     const finishTimeout = setTimeout(() => setFinish(true), tim.finish);
 
     return () => {
@@ -39,7 +33,7 @@ export const Loader = () => {
       clearTimeout(loadTimeout);
       clearTimeout(drawTimeout);
       clearTimeout(fillTimeout);
-      clearTimeout(transformTimeout);
+      clearTimeout(transTimeout);
       clearTimeout(fadeTimeout);
       clearTimeout(finishTimeout);
     };

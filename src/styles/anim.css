@@ -1,0 +1,117 @@
+/* Right to Left */
+@keyframes rl {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.rl {
+  position: relative;
+  opacity: 0;
+  animation: rl 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Right to Left */
+@keyframes lr {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.lr {
+  position: relative;
+  opacity: 0;
+  animation: lr 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Up to Down */
+@keyframes ud {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.ud {
+  position: relative;
+  opacity: 0;
+  animation: ud 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Down to Up */
+@keyframes du {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.du {
+  position: relative;
+  opacity: 0;
+  animation: du 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Blur In */
+@keyframes bi {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.bi {
+  animation: bi 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Blur Out */
+@keyframes bo {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.bo {
+  animation: bo 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+
+/*custom animss*/
+
+@keyframes dive{
+  from {
+    opacity: 0;
+    transform: translateX(100%) rotate(-90deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0);
+  }
+}
+
+.dive {
+  animation: dive 3s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
