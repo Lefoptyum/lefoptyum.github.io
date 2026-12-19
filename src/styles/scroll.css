@@ -1,0 +1,15 @@
+.scroll {
+  animation-play-state: paused;
+}
+
+.scroll.play {
+  animation-play-state: running;
+}
+
+.stg {
+  animation-delay: calc(var(--i) * 0.15s);
+  transition:
+    transform 1s ease-in-out,
+    top 0.3s var(--transition);
+  will-change: transform, opacity;
+}

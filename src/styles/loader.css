@@ -1,0 +1,29 @@
+.loader {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background-color: var(--background);
+  transition: opacity 1s var(--transition);
+}
+
+.loader-logo {
+  opacity: 0;
+  transition:
+    opacity 0.3s ease,
+    transform 1s var(--transition);
+}
+
+.loader-path {
+  stroke-dasharray: 933.4843;
+  stroke: var(--white);
+  stroke-width: 1;
+  fill: none;
+  stroke-dashoffset: 933.4843;
+  transition:
+    fill 0.5s var(--transition),
+    stroke-dashoffset 2s var(--transition);
+}
