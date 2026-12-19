@@ -1,7 +1,7 @@
-const Content = ({ id, className="", childeren }) => {
+const Content = ({ id, className = "", children }) => {
   return (
     <div className={`content-section ${className}`} id={id}>
-      {childeren}
+      {children}
     </div>
   );
 };

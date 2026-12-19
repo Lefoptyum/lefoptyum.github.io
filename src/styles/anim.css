@@ -98,10 +98,9 @@
   animation: bo 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
 }
 
-
 /*custom animss*/
 
-@keyframes dive{
+@keyframes dive {
   from {
     opacity: 0;
     transform: translateX(100%) rotate(-90deg);

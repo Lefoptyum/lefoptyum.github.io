@@ -1,13 +1,25 @@
 :root {
-  --background: #000000;
-  --transition:0.5s ease-in-out;
-  --white: #ffffff;
-  
-  --text: var(--white);
+  /* Nord Polar Night Palette */
+  --nordbg: #050608;
+  --nord0: #2e3440;
+  --nord1: #3b4252;
+  --nord2: #434c5e;
+  --nord3: #4c566a;
+  --nord0opac: #576278;
+
+  /* Semantic UI Aliases */
+  --bg-base: var(--nordbg);
+  --bg-surface: var(--nord0);
+  --bg-elevated: var(--nord1);
+  --border-subtle: var(--nord2);
+  --text-muted: var(--nord3);
+
+  --transition: 0.5s ease-in-out;
+  --text: #A0AABE;
 }
 
-*{
- color:var(--text)
+* {
+  color: var(--text);
 }
 
 .content-section {

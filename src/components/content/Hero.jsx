@@ -1,12 +1,10 @@
-import React from 'react'
-import Content from '../utils/Content.jsx'
+import React from "react";
+import Content from "../utils/Content.jsx";
 
 const Hero = () => {
-  return (
-    <Content id="hero">
-      Hero
-    </Content>
-  )
-}
+  return <Content id="hero">
+    sybau whast what what
+  </Content>;
+};
 
-export default Hero
+export default Hero;

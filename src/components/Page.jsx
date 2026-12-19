@@ -1,11 +1,13 @@
 import Hero from "./content/Hero.jsx";
+import Nav from "./Tailored/Nav.jsx";
 import Scroll from "./utils/Scroll.jsx";
 
 const Page = () => {
   return (
     <>
       <Scroll>
-         <Hero />
+        <Nav />
+        <Hero />
       </Scroll>
     </>
   );
