@@ -13,6 +13,15 @@ import fuzz3 from "../../assets/flairs/fuzz3.svg";
 const Hero = () => {
   return (
     <Content id="hero" className="cflex">
+        {/* flairs and content */}
+      <img className="flair fuzz fuzz1" src={fuzz1} alt="" />
+      <img className="flair fuzz fuzz2" src={fuzz2} alt="" />
+      <img className="flair fuzz fuzz3" src={fuzz3} alt="" />
+      <img className="flair bricks" src={bricks} alt="Bricks" />
+      <img className="flair coins" src={coins} alt="Coins" />
+      <img className="flair cube" src={cube} alt="Cube" />
+      <img className="flair helmet" src={helmet} alt="Helmet" />
+      {/* Actual content */}
       <div className="hero-cnt cflex">
         <div className="hcs cflex">
           <div className="hero-header cflex">
@@ -33,14 +42,7 @@ const Hero = () => {
           <Carousel />
         </div>
       </div>
-      {/* flairs and content */}
-      <img className="flair fuzz fuzz1" src={fuzz1} alt="" />
-      <img className="flair fuzz fuzz2" src={fuzz2} alt="" />
-      <img className="flair fuzz fuzz3" src={fuzz3} alt="" />
-      <img className="flair bricks" src={bricks} alt="Bricks" />
-      <img className="flair coins" src={coins} alt="Coins" />
-      <img className="flair cube" src={cube} alt="Cube" />
-      <img className="flair helmet" src={helmet} alt="Helmet" />
+
 
       <svg
         class="wave-divider"

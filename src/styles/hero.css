@@ -104,6 +104,7 @@ position:relative;
 .fuzz2 {
   top: 70%;
   left: 15%;
+  z-index: 0;
   /* transform: rotate(15deg); */
 }
 .fuzz3 {
@@ -124,6 +125,9 @@ position:relative;
 
 
 @media (max-width: 1500px) {
+
+
+
  .hero-cnt{
   flex-direction: column;
   gap: 100px;
@@ -149,13 +153,15 @@ position:relative;
 }
 
  #hero{
-  padding: 20dvh 0 0 0;
+  padding: 15dvh 0 0 0;
   gap: 20px;
  }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
  .content-section >* {
   transform:scale(0.7)
  }
 }
+
+@media (max-width: 1700px) {}

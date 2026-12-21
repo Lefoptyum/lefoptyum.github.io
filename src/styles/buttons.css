@@ -7,10 +7,20 @@
   background: transparent;
   border: 3px solid var(--text-muted);
   cursor: pointer;
+  transition: 300ms ease-in-out;
 }
 
 .btn-alt.active {
   background: var(--accent);
   color: var(--bg-base);
   border: none;
+}
+
+.btn-alt:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 3px 3px 0 var(--accent);
+}
+.btn-alt.active:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 3px 3px 0 var(--text-muted);
 }

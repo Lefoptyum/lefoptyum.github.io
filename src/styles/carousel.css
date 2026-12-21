@@ -68,7 +68,7 @@
 }
 
 .car-arrow-btn:hover {
-  background: #9e9384;
+  background: var(--accent);
   transform: scale(1.05);
 }
 
