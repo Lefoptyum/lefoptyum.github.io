@@ -20,12 +20,13 @@ const Hero = () => {
       <img className="flair bricks" src={bricks} alt="Bricks" />
       <img className="flair coins" src={coins} alt="Coins" />
       <img className="flair cube" src={cube} alt="Cube" />
-      <img className="flair helmet" src={helmet} alt="Helmet" />
       {/* Actual content */}
       <div className="hero-cnt cflex">
         <div className="hcs cflex">
           <div className="hero-header cflex">
-            <h1>Hi Im Lefoptyum </h1>
+            <h1>Hi Im <br /> Lefoptyum </h1>
+                  <img className="flair helmet" src={helmet} alt="Helmet" />
+
             <img className="flair hammer" src={hammer} alt="Hammer" />
           </div>
           <p>

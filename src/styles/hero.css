@@ -59,7 +59,7 @@ position:relative;
   position: absolute;
   z-index:0;
   filter: brightness(0) invert(1);
-  opacity: 0.5;
+  opacity: 0.15;
   height: 50px;
   width: 50px;
 }
@@ -71,23 +71,13 @@ position:relative;
 }
 
 .coins {
-  top: 10%;
-  left: 25%;
+  top: 50%;
+  left: 5%;
   transform: rotate(15deg);
 }
 .cube {
-  top: 10%;
-  left: 45%;
-  transform: rotate(-15deg);
-}
-.hammer {
-  bottom:50%;
-  left: 100%;
-  transform: scaleX(-1);
-}
-.helmet {
-  top: 10%;
-  left: 85%;
+  top: 75%;
+  left: 95%;
   transform: rotate(-15deg);
 }
 
@@ -117,10 +107,11 @@ position:relative;
   left: 100%;
   transform: scaleX(-1);
 }
+
 .helmet {
-  top: 10%;
-  left: 85%;
-  transform: rotate(-15deg);
+  bottom: 100%;
+  right: 100%;
+  transform: rotate(-25deg);
 }
 
 
