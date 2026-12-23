@@ -11,7 +11,7 @@ export default function App() {
           path="/"
           element={
             <>
-              {/* <Loader /> */}
+              <Loader />
               <Suspense fallback={null}>
                 <Page />
               </Suspense>

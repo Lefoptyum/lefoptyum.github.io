@@ -19,7 +19,7 @@
 
 .loader-path {
   stroke-dasharray: 933.4843;
-  stroke: var(--white);
+  stroke: var(--text);
   stroke-width: 1;
   fill: none;
   stroke-dashoffset: 933.4843;
