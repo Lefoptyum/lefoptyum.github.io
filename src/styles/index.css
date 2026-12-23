@@ -1,21 +1,15 @@
 :root {
   /* Nord Polar Night Palette */
-  --nord-bg: #050608;
-  --nord0: #2e3440;
-  --nord1: #3b4252;
-  --nord2: #434c5e;
-  --nord3: #4c566a;
-  --nord0opac: #242936;
-
-  --nordAcc: #88c0d0;
 
   /* Semantic UI Aliases */
-  --bg-base: var(--nord0);
-  --bg-surface: var(--nord1);
-  --bg-elevated: var(--nord2);
-  --border-subtle: var(--nord3);
-  --accent: var(--nordAcc);
-  --text-muted: var(--nord3);
+  --bg-base: #141C2D;
+  --bg-surface: #202B3E;
+  --bg-elevated: #2B384D;
+  --border-subtle: #43516A;
+
+  --accent: #88C0D0;
+  --text: #ECEFF4;
+  --text-muted: #A0AEC0;
 
   --transition: 0.5s ease-in-out;
   --text: #fff;

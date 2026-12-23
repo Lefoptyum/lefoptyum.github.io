@@ -33,3 +33,5 @@
 /\*\* FAQ section~
 
 /\*\* Single domain, no footer navigation bar
+
+/\*\* accordion

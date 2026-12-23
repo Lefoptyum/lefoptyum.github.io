@@ -12,7 +12,7 @@
   margin: 0;
   padding: 0.45rem 1rem;
 
-  background-color: color-mix(in srgb, var(--nord0opac) 50%, transparent);
+  background-color: color-mix(in srgb, var(--border-subtle) 50%, transparent);
   border-radius: 10px;
 }
 
