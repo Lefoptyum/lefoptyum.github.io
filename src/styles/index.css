@@ -2,14 +2,14 @@
   /* Nord Polar Night Palette */
 
   /* Semantic UI Aliases */
-  --bg-base: #141C2D;
-  --bg-surface: #202B3E;
-  --bg-elevated: #2B384D;
-  --border-subtle: #43516A;
+  --bg-base: #141c2d;
+  --bg-surface: #202b3e;
+  --bg-elevated: #2b384d;
+  --border-subtle: #43516a;
 
-  --accent: #88C0D0;
-  --text: #ECEFF4;
-  --text-muted: #A0AEC0;
+  --accent: #88c0d0;
+  --text: #eceff4;
+  --text-muted: #a0aec0;
 
   --transition: 0.5s ease-in-out;
   --text: #fff;
@@ -28,5 +28,6 @@
 }
 
 h1 {
- font-family: "BBH Bartle", sans-serif;  font-size: 2.2em;
+  font-family: "BBH Bartle", sans-serif;
+  font-size: 2.2em;
 }

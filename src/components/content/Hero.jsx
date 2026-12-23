@@ -13,7 +13,7 @@ import fuzz3 from "../../assets/flairs/fuzz3.svg";
 const Hero = () => {
   return (
     <Content id="hero" className="cflex">
-        {/* flairs and content */}
+      {/* flairs and content */}
       <img className="flair fuzz fuzz1" src={fuzz1} alt="" />
       <img className="flair fuzz fuzz2" src={fuzz2} alt="" />
       <img className="flair fuzz fuzz3" src={fuzz3} alt="" />
@@ -24,8 +24,10 @@ const Hero = () => {
       <div className="hero-cnt cflex">
         <div className="hcs cflex">
           <div className="hero-header cflex">
-            <h1>Hi Im <br /> Lefoptyum </h1>
-                  <img className="flair helmet" src={helmet} alt="Helmet" />
+            <h1>
+              Hi Im <br /> Lefoptyum{" "}
+            </h1>
+            <img className="flair helmet" src={helmet} alt="Helmet" />
 
             <img className="flair hammer" src={hammer} alt="Hammer" />
           </div>
@@ -43,7 +45,6 @@ const Hero = () => {
           <Carousel />
         </div>
       </div>
-
 
       <svg
         class="wave-divider"

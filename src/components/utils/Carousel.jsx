@@ -1,4 +1,8 @@
 import { useRef, useEffect, useState } from "react";
+import hImg1 from "../../assets/lefo-fra39.jpg";
+import hImg2 from "../../assets/lefo-highlands7.jpg";
+import hImg3 from "../../assets/lefo-newroad3.jpg";
+import hImg4 from "../../assets/lefo-flobby.jpg";
 
 const CARD_POSITIONS = [
   { r: 6, x: 10, y: -10 },
@@ -8,10 +12,10 @@ const CARD_POSITIONS = [
 ];
 
 const SLIDES = [
-  { cardBg: "#d9d9d9" },
-  { cardBg: "#9e9e9e" },
-  { cardBg: "#7a7a7a" },
-  { cardBg: "#5e5e5e" },
+  { cardBg: hImg1 },
+  { cardBg: hImg2 },
+  { cardBg: hImg3 },
+  { cardBg: hImg4 },
 ];
 
 function ArrowRight() {
@@ -295,7 +299,7 @@ export default function Carousel() {
           >
             <div
               className="cardstack-card-content cflex"
-              style={{ background: slide.cardBg }}
+              style={{ background: `url(${slide.cardBg})` }}
             />
           </div>
         ))}
