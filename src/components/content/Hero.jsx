@@ -15,22 +15,22 @@ const Hero = () => {
   return (
     <Content id="hero" className="cflex">
       {/* flairs and content */}
-      <SET className="ud flair-set fuzz1" i={15}>
+      <SET className="bi flair-set fuzz1" i={17}>
         <img className="flair fuzz" src={fuzz1} alt="" />
       </SET>
-      <SET className="du flair-set fuzz2" i={15}>
+      <SET className="bi flair-set fuzz2" i={17}>
         <img className="flair fuzz" src={fuzz2} alt="" />
       </SET>
-      <SET className="rl flair-set fuzz3" i={15}>
+      <SET className="bi flair-set fuzz3" i={17}>
         <img className="flair fuzz" src={fuzz3} alt="" />
       </SET>
-      <SET className="lr flair-set bricks" i={16}>
+      <SET className="bi flair-set bricks" i={17}>
         <img className="flair bricks" src={bricks} alt="Bricks" />
       </SET>
-      <SET className="lr flair-set coins" i={16}>
+      <SET className="bi flair-set coins" i={17}>
         <img className="flair coins" src={coins} alt="Coins" />
       </SET>
-      <SET className="rl flair-set cube" i={16}>
+      <SET className="bi flair-set cube" i={17}>
         <img className="flair cube" src={cube} alt="Cube" />
       </SET>
       {/* Actual content */}
@@ -40,10 +40,10 @@ const Hero = () => {
             <h1 className="stg ud" style={{ "--i": 15 }}>
               Hi Im <br /> Lefoptyum
             </h1>
-            <SET className="rl flair-set hammer" i={15}>
+            <SET className="bi flair-set hammer" i={15}>
               <img className="flair hammer" src={hammer} alt="Hammer" />
             </SET>
-            <SET className="du flair-set helmet" i={15}>
+            <SET className="bi flair-set helmet" i={15}>
               <img className="flair helmet" src={helmet} alt="Helmet" />
             </SET>
           </div>
