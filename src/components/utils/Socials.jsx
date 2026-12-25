@@ -19,7 +19,7 @@ const $ = (logo, i) => {
   const anim = logo != gmail ? "lr" : "rl";
   // console.log(i, ifin);
   return (
-    <a href={link}>
+    <a href={link} key={i}>
       <SET className={anim} i={ifin}>
         <svg
           className="logo-flair"
@@ -29,7 +29,7 @@ const $ = (logo, i) => {
           <path
             // stroke="#000000"
             // stroke-linejoin="round"
-            stroke-width="1"
+            strokeWidth="1"
             d={logo}
           ></path>
         </svg>

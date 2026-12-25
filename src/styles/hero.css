@@ -109,14 +109,24 @@
 }
 
 .hammer {
-  bottom: 50%;
-  left: 100%;
   transform: scaleX(-1);
 }
 
-.helmet {
+.hammer-set {
+  position: absolute;
+  bottom: 100%;
+  left: 100%;
+}
+
+.helmet-set {
+  height:50px;
+  width: 50px;
+  position: absolute;
   bottom: 100%;
   right: 100%;
+}
+
+.helmet {
   transform: rotate(-25deg);
 }
 

@@ -40,19 +40,17 @@ const Nav = () => {
           <img
             src={"/logo.svg"}
             alt="Logo"
-            className="nav-img lr stg"
+            className="nav-img bi stg"
             style={{ "--i": 17 }}
             width={40}
             height={40}
           />
-          <img
-            src={"/logo.svg"}
+          <h2
             className="nav-mark lr stg"
             style={{ "--i": 18 }}
-            alt="Wordmark"
             width={120}
             height={20}
-          />
+          >Lefoptyum</h2>
         </a>
       </div>
       <button

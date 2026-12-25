@@ -20,14 +20,14 @@
   width: 40px;
   height: 40px;
   object-fit: contain;
-  transition: transform 1s ease-in-out;
+  transition: transform 3s ease-in-out;
 }
 
 .nav-mark {
   width: auto;
   height: 20px;
   object-fit: contain;
-  transition: transform 1s ease-in-out;
+  transition: transform 3s ease-in-out;
 }
 
 .nav-img:hover {
@@ -68,14 +68,20 @@
   width: 100%;
   height: 3px;
 
-  background: var(--white);
+  background: var(--text);
   border-radius: 2px;
 
   transition: all 0.3s ease;
 }
 
+/* .nav-toggle.open{
+    width: 35px;
+  height: 35px;
+  padding: 4px;
+} */
+
 .nav-toggle.open span:nth-child(1) {
-  transform: rotate(30deg) translate(3px, 6px) scale(1.2);
+  transform: rotate(30deg) translate(3px, 6px) scale(1);
 }
 
 .nav-toggle.open span:nth-child(2) {
@@ -83,7 +89,7 @@
 }
 
 .nav-toggle.open span:nth-child(3) {
-  transform: rotate(-30deg) translate(3px, -6px) scale(1.2);
+  transform: rotate(-30deg) translate(3px, -6px) scale(1);
 }
 
 /* Responsive navigation */

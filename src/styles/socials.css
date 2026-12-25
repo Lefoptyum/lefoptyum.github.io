@@ -47,7 +47,7 @@
 
 .logo-flair:hover path {
   fill: var(--accent);
-  transform: scale(1.1);
+  transform: scale(1.1) translateX(-1px);
   /* background-color: var(--accent); */
 }
 

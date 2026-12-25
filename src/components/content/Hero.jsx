@@ -49,10 +49,10 @@ const Hero = () => {
             <h1 className="stg ud" style={{ "--i": 15 }}>
               Hi Im <br /> Lefoptyum
             </h1>
-            <SET className="bi flair-set hammer" i={15}>
+            <SET className="rl flair-set hammer-set" i={15}>
               <img className="flair hammer" src={hammer} alt="Hammer" />
             </SET>
-            <SET className="bi flair-set helmet" i={15}>
+            <SET className="ud flair-set helmet-set" i={15}>
               <img className="flair helmet" src={helmet} alt="Helmet" />
             </SET>
           </div>
