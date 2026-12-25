@@ -9,45 +9,64 @@ import helmet from "../../assets/flairs/helmet-svgrepo-com.svg";
 import fuzz1 from "../../assets/flairs/fuzz1.svg";
 import fuzz2 from "../../assets/flairs/fuzz2.svg";
 import fuzz3 from "../../assets/flairs/fuzz3.svg";
+import SET from "../Tailored/SET.jsx";
 
 const Hero = () => {
   return (
     <Content id="hero" className="cflex">
       {/* flairs and content */}
-      <img className="flair fuzz fuzz1" src={fuzz1} alt="" />
-      <img className="flair fuzz fuzz2" src={fuzz2} alt="" />
-      <img className="flair fuzz fuzz3" src={fuzz3} alt="" />
-      <img className="flair bricks" src={bricks} alt="Bricks" />
-      <img className="flair coins" src={coins} alt="Coins" />
-      <img className="flair cube" src={cube} alt="Cube" />
+      <SET className="ud flair-set fuzz1" i={15}>
+        <img className="flair fuzz" src={fuzz1} alt="" />
+      </SET>
+      <SET className="du flair-set fuzz2" i={15}>
+        <img className="flair fuzz" src={fuzz2} alt="" />
+      </SET>
+      <SET className="rl flair-set fuzz3" i={15}>
+        <img className="flair fuzz" src={fuzz3} alt="" />
+      </SET>
+      <SET className="lr flair-set bricks" i={16}>
+        <img className="flair bricks" src={bricks} alt="Bricks" />
+      </SET>
+      <SET className="lr flair-set coins" i={16}>
+        <img className="flair coins" src={coins} alt="Coins" />
+      </SET>
+      <SET className="rl flair-set cube" i={16}>
+        <img className="flair cube" src={cube} alt="Cube" />
+      </SET>
       {/* Actual content */}
       <div className="hero-cnt cflex">
         <div className="hcs cflex">
           <div className="hero-header cflex">
-            <h1>
-              Hi Im <br /> Lefoptyum{" "}
+            <h1 className="stg ud" style={{ "--i": 15 }}>
+              Hi Im <br /> Lefoptyum
             </h1>
-            <img className="flair helmet" src={helmet} alt="Helmet" />
-
-            <img className="flair hammer" src={hammer} alt="Hammer" />
+            <SET className="rl flair-set hammer" i={15}>
+              <img className="flair hammer" src={hammer} alt="Hammer" />
+            </SET>
+            <SET className="du flair-set helmet" i={15}>
+              <img className="flair helmet" src={helmet} alt="Helmet" />
+            </SET>
           </div>
-          <p>
+          <p className="stg du" style={{ "--i": 16 }}>
             I'm a Roblox Developer specializing in building high-poly CSG
             buildings, with around 5 years of experience in this field.
           </p>
 
           <div className="btn-list cflex">
-            <button className="btn-alt active">Get in Touch</button>
-            <button className="btn-alt">Learn More</button>
+            <button className="btn-alt active stg du" style={{ "--i": 17 }}>
+              Get in Touch
+            </button>
+            <button className="btn-alt stg du" style={{ "--i": 18 }}>
+              Learn More
+            </button>
           </div>
         </div>
-        <div className="cflex hcs hero-carousel">
+        <div className="cflex hcs hero-carousel stg rl" style={{ "--i": 15 }}>
           <Carousel />
         </div>
       </div>
-
       <svg
-        class="wave-divider"
+        className="wave-divider"
         viewBox="0 0 1440 120"
         xmlns="http://www.w3.org/2000/svg"
       >

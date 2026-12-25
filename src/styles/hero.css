@@ -55,6 +55,10 @@
   align-items: center;
 }
 
+.flair-set {
+  position: absolute;
+}
+
 .flair {
   position: absolute;
   z-index: 0;
@@ -93,7 +97,7 @@
 }
 .fuzz2 {
   top: 70%;
-  left: 15%;
+  left: 25%;
   z-index: 0;
   /* transform: rotate(15deg); */
 }
@@ -102,6 +106,7 @@
   left: 85%;
   /* transform: rotate(-15deg); */
 }
+
 .hammer {
   bottom: 50%;
   left: 100%;
@@ -112,6 +117,12 @@
   bottom: 100%;
   right: 100%;
   transform: rotate(-25deg);
+}
+
+@media (max-width: 1800px) {
+  #hero {
+    padding: 10dvh 10dvh;
+  }
 }
 
 @media (max-width: 1500px) {
@@ -139,7 +150,7 @@
   }
 
   #hero {
-    padding: 15dvh 0 0 0;
+    padding: 10dvh 0 0 0;
     gap: 20px;
   }
 }

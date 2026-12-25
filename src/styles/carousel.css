@@ -83,6 +83,11 @@
 .car-arrow-btn:hover {
   background: var(--accent);
   transform: scale(1.05);
+  color: var(--bg-surface);
+}
+
+.car-arrow-btn:hover svg path {
+  stroke: var(--bg-surface);
 }
 
 .car-arrow-btn:disabled {

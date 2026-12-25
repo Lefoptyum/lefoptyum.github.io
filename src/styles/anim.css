@@ -1,26 +1,8 @@
-/* Right to Left */
-@keyframes rl {
-  from {
-    opacity: 0;
-    transform: translateX(-40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0px);
-  }
-}
-
-.rl {
-  position: relative;
-  opacity: 0;
-  animation: rl 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
-}
-
-/* Right to Left */
+/* Left to right */
 @keyframes lr {
   from {
     opacity: 0;
-    transform: translateX(40px);
+    transform: translateX(-40px);
   }
   to {
     opacity: 1;
@@ -32,6 +14,24 @@
   position: relative;
   opacity: 0;
   animation: lr 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* Right to Left */
+@keyframes rl {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.rl {
+  position: relative;
+  opacity: 0;
+  animation: rl 1s cubic-bezier(0.77, 0, 0.175, 1) forwards;
 }
 
 /* Up to Down */

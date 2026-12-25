@@ -1,0 +1,64 @@
+.socials {
+  position: fixed;
+  height: 50dvh;
+  width: 5dvw;
+
+  bottom: 0;
+
+  gap: 15px;
+  justify-content: flex-end;
+
+  flex-direction: column;
+
+  z-index: 998;
+  /* background-color: red; */
+}
+
+.socials.left {
+  left: 0;
+}
+.socials.right {
+  right: 0;
+}
+
+.line {
+  /* position: absolute; */
+  margin-top: 20px;
+  /* bottom: 20px; */
+  width: 5px;
+  height: 20%;
+  background-color: var(--text);
+  opacity: 0.75;
+  border-radius: 100px;
+}
+
+.logo-flair {
+  /* position: absolute; */
+  z-index: 0;
+  /* filter: brightness(0) invert(1); */
+  fill: var(--text);
+  opacity: 0.75;
+  height: 40px;
+  width: 40px;
+}
+.logo-flair path {
+  transition: 0.2s ease-in-out;
+}
+
+.logo-flair:hover path {
+  fill: var(--accent);
+  transform: scale(1.1);
+  /* background-color: var(--accent); */
+}
+
+@media (max-width: 768px) {
+  .socials {
+    display: none;
+  }
+}
+
+@media (max-width: 1500px) {
+  .socials {
+    width: 7dvw;
+  }
+}
