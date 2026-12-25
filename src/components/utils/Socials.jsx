@@ -16,7 +16,7 @@ const logos = [artstation, discord, roblox, twitter];
 const $ = (logo, i) => {
   const link = links[i];
   const ifin = logo != gmail ? 20 - i : 16;
-  const anim= logo != gmail ? "lr" : "rl"
+  const anim = logo != gmail ? "lr" : "rl";
   // console.log(i, ifin);
   return (
     <a href={link}>
