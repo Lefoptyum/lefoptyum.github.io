@@ -13,7 +13,7 @@
 
   --transition: 0.5s ease-in-out;
   --text: #fff;
-  --text-muted: var(--nord3);
+  --text-muted: #bfc0ca;
 }
 
 * {

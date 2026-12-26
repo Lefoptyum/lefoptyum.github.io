@@ -50,7 +50,9 @@ const Nav = () => {
             style={{ "--i": 18 }}
             width={120}
             height={20}
-          >Lefoptyum</h2>
+          >
+            Lefoptyum
+          </h2>
         </a>
       </div>
       <button

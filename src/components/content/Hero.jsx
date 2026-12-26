@@ -62,12 +62,12 @@ const Hero = () => {
           </p>
 
           <div className="btn-list cflex">
-            <button className="btn-alt active stg du" style={{ "--i": 17 }}>
-              Get in Touch
-            </button>
-            <button className="btn-alt stg du" style={{ "--i": 18 }}>
-              Learn More
-            </button>
+            <SET className="ud" i={17}>
+              <button className="btn-alt active ">Get in Touch</button>
+            </SET>
+            <SET className="ud" i={18}>
+              <button className="btn-alt">Learn More</button>
+            </SET>
           </div>
         </div>
         <div className="cflex hcs hero-carousel stg rl" style={{ "--i": 15 }}>

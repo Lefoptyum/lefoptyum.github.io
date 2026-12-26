@@ -8,12 +8,13 @@
   border: 3px solid var(--border-subtle);
   cursor: pointer;
   transition: 300ms ease-in-out;
+  box-sizing: border-box;
 }
 
 .btn-alt.active {
   background: var(--accent);
   color: var(--bg-base);
-  border: none;
+  border: 3px solid var(--accent);
 }
 
 .btn-alt:hover {
@@ -22,5 +23,10 @@
 }
 .btn-alt.active:hover {
   transform: translate(-3px, -3px);
-  box-shadow: 3px 3px 0 var(--text-muted);
+  box-shadow: 3px 3px 0 var(--border-subtle);
+}
+
+.btn-alt.large:hover {
+  transform: translate(-10px, -10px);
+  box-shadow: 10px 10px 0 var(--accent);
 }

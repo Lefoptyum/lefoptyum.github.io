@@ -1,3 +1,7 @@
 #projects {
   background-color: var(--bg-surface);
+  flex-direction: column;
+  gap: 10dvh;
+  padding: 5dvh 10dvw;
+  height: fit-content;
 }
