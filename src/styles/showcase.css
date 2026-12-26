@@ -1,0 +1,34 @@
+.showcase-cnt{
+    flex-direction: column;
+      width: 75%;
+      gap: 20px;
+      height: fit-content;
+}
+
+.showcase{
+    width: 100%;
+    gap: 20px;
+    height: fit-content;
+}
+
+.show-item{
+    position: relative;
+    aspect-ratio: 1/1;
+    width: 30%;
+    border-radius: 10px;
+    background-color: red;
+    outline: 3px solid white;
+    transition: 0.3s ease-in-out;
+   padding: 10px;
+}
+
+.show-item:hover{
+    transform: translateY(-10px);
+}
+.hammer-sh{
+    height: 50px;
+    width: 50px;
+    filter: invert(1);
+    opacity: 1;
+    left: 10px;
+}

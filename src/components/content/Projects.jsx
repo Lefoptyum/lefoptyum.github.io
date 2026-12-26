@@ -1,9 +1,11 @@
 import React from "react";
 import Content from "../utils/Content";
-import Gallery from "../utils/Gallery";import hImg1 from "../../assets/lefo-fra39.jpg";
+import Gallery from "../utils/Gallery";
+import hImg1 from "../../assets/lefo-fra39.jpg";
 import hImg2 from "../../assets/lefo-highlands7.jpg";
 import hImg3 from "../../assets/lefo-newroad3.jpg";
 import hImg4 from "../../assets/lefo-flobby.jpg";
+import Showcase from "../utils/Showcase";
 
 const Projects = () => {
   return (
@@ -11,7 +13,7 @@ const Projects = () => {
       <h1>My Projects:</h1>
       <Gallery
         img={hImg1}
-        title={"Castle"}
+        title={"Manor"}
         desc="asdadasdasdasdsadasdasdasd"
         className="right"
         plaq={`(2021) passion project modeled after Newroad`}
@@ -23,7 +25,7 @@ const Projects = () => {
         className="left"
         plaq={"(2022) Made for comission to @"}
       />
-        <Gallery
+      <Gallery
         img={hImg3}
         title={"New Road"}
         desc="asdadasdasdasdsadasdasdasd"
@@ -37,6 +39,7 @@ const Projects = () => {
         className="left"
         plaq={"(2022) Made for comission to @"}
       />
+      {/* <Showcase /> */}
     </Content>
   );
 };
